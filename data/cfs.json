@@ -1,8 +1,8 @@
 {
  "source": "BITRE Domestic Airlines On Time Performance (data.gov.au, CC-BY 3.0 AU)",
  "source_url": "https://data.gov.au/data/dataset/domestic-airline-on-time-performance",
- "fetched_at": "2026-09-06",
- "latest_month": "2026-07",
+ "fetched_at": "2026-11-30",
+ "latest_month": "2026-10",
  "cfs": [
   {
    "month": "2004-01",
@@ -16113,6 +16113,168 @@
    "dep_on_time": 136,
    "airline": "All Airlines",
    "direction": "arrivals"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 117,
+   "flown": 115,
+   "cancelled": 2,
+   "dep_on_time": 93,
+   "airline": "QantasLink",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 117,
+   "flown": 115,
+   "cancelled": 2,
+   "dep_on_time": 87,
+   "airline": "QantasLink",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 80,
+   "flown": 79,
+   "cancelled": 1,
+   "dep_on_time": 59,
+   "airline": "Rex Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 75,
+   "flown": 74,
+   "cancelled": 1,
+   "dep_on_time": 50,
+   "airline": "Rex Airlines",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 197,
+   "flown": 194,
+   "cancelled": 3,
+   "dep_on_time": 152,
+   "airline": "All Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 192,
+   "flown": 189,
+   "cancelled": 3,
+   "dep_on_time": 137,
+   "airline": "All Airlines",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 113,
+   "flown": 111,
+   "cancelled": 2,
+   "dep_on_time": 88,
+   "airline": "QantasLink",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 113,
+   "flown": 111,
+   "cancelled": 2,
+   "dep_on_time": 75,
+   "airline": "QantasLink",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 81,
+   "flown": 81,
+   "cancelled": 0,
+   "dep_on_time": 67,
+   "airline": "Rex Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 80,
+   "flown": 80,
+   "cancelled": 0,
+   "dep_on_time": 64,
+   "airline": "Rex Airlines",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 194,
+   "flown": 192,
+   "cancelled": 2,
+   "dep_on_time": 155,
+   "airline": "All Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 193,
+   "flown": 191,
+   "cancelled": 2,
+   "dep_on_time": 139,
+   "airline": "All Airlines",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 117,
+   "flown": 113,
+   "cancelled": 4,
+   "dep_on_time": 70,
+   "airline": "QantasLink",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 116,
+   "flown": 112,
+   "cancelled": 4,
+   "dep_on_time": 63,
+   "airline": "QantasLink",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 85,
+   "flown": 85,
+   "cancelled": 0,
+   "dep_on_time": 59,
+   "airline": "Rex Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 84,
+   "flown": 84,
+   "cancelled": 0,
+   "dep_on_time": 59,
+   "airline": "Rex Airlines",
+   "direction": "arrivals"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 202,
+   "flown": 198,
+   "cancelled": 4,
+   "dep_on_time": 129,
+   "airline": "All Airlines",
+   "direction": "departures"
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 200,
+   "flown": 196,
+   "cancelled": 4,
+   "dep_on_time": 122,
+   "airline": "All Airlines",
+   "direction": "arrivals"
   }
  ],
  "national": [
@@ -18012,6 +18174,27 @@
    "flown": 46714,
    "cancelled": 718,
    "dep_on_time": 36821
+  },
+  {
+   "month": "2026-08",
+   "scheduled": 44309,
+   "flown": 43808,
+   "cancelled": 501,
+   "dep_on_time": 35797
+  },
+  {
+   "month": "2026-09",
+   "scheduled": 45906,
+   "flown": 45324,
+   "cancelled": 582,
+   "dep_on_time": 35793
+  },
+  {
+   "month": "2026-10",
+   "scheduled": 46314,
+   "flown": 45554,
+   "cancelled": 760,
+   "dep_on_time": 33839
   }
  ],
  "compare": {
@@ -20941,6 +21124,48 @@
     "flown": 169,
     "cancelled": 5,
     "dep_on_time": 135
+   },
+   {
+    "month": "2026-08",
+    "scheduled": 178,
+    "flown": 172,
+    "cancelled": 6,
+    "dep_on_time": 121
+   },
+   {
+    "month": "2026-08",
+    "scheduled": 184,
+    "flown": 178,
+    "cancelled": 6,
+    "dep_on_time": 117
+   },
+   {
+    "month": "2026-09",
+    "scheduled": 190,
+    "flown": 184,
+    "cancelled": 6,
+    "dep_on_time": 149
+   },
+   {
+    "month": "2026-09",
+    "scheduled": 191,
+    "flown": 186,
+    "cancelled": 5,
+    "dep_on_time": 133
+   },
+   {
+    "month": "2026-10",
+    "scheduled": 170,
+    "flown": 169,
+    "cancelled": 1,
+    "dep_on_time": 122
+   },
+   {
+    "month": "2026-10",
+    "scheduled": 169,
+    "flown": 169,
+    "cancelled": 0,
+    "dep_on_time": 115
    }
   ],
   "bnk": [
@@ -24611,6 +24836,48 @@
     "flown": 170,
     "cancelled": 0,
     "dep_on_time": 119
+   },
+   {
+    "month": "2026-08",
+    "scheduled": 147,
+    "flown": 146,
+    "cancelled": 1,
+    "dep_on_time": 119
+   },
+   {
+    "month": "2026-08",
+    "scheduled": 147,
+    "flown": 146,
+    "cancelled": 1,
+    "dep_on_time": 119
+   },
+   {
+    "month": "2026-09",
+    "scheduled": 157,
+    "flown": 156,
+    "cancelled": 1,
+    "dep_on_time": 126
+   },
+   {
+    "month": "2026-09",
+    "scheduled": 157,
+    "flown": 157,
+    "cancelled": 0,
+    "dep_on_time": 123
+   },
+   {
+    "month": "2026-10",
+    "scheduled": 172,
+    "flown": 170,
+    "cancelled": 2,
+    "dep_on_time": 125
+   },
+   {
+    "month": "2026-10",
+    "scheduled": 171,
+    "flown": 171,
+    "cancelled": 0,
+    "dep_on_time": 121
    }
   ]
  }
