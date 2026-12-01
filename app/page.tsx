@@ -376,6 +376,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
         <div className="hero-meta">
           <span />
           <p>CFS / SYD</p>
+          <a className="mt-3 inline-block font-sans text-base font-semibold normal-case text-alert underline" href="#airfares">
+            Compare airfares
+          </a>
         </div>
         <h1 className="hero-title" aria-label="COFFS HARBOUR FLIGHT CANCELLATIONS">
           <span className="hero-title-layer hero-title-base" aria-hidden="true">
@@ -400,9 +403,6 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
           <p className="hero-small">
             Monthly BITRE route data refreshed {monthlyRefresh}. The latest reporting month is {monthName(latest)}.
           </p>
-          <a className="mt-4 inline-block text-base font-semibold text-alert underline" href="#airfares">
-            Compare return airfares
-          </a>
         </div>
       </header>
 
