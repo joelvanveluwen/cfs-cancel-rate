@@ -1,6 +1,9 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import Link from "next/link";
+import FareComparison from "./fare-comparison";
+import InquiryBanner from "./inquiry-banner";
+import { monthName } from "./month-name";
 import type { ReactNode } from "react";
 
 interface Row {
@@ -51,14 +54,6 @@ type RangeOption = (typeof RANGE_OPTIONS)[number];
 const pct = (c: number, s: number, dp = 1) => (s > 0 ? `${((c / s) * 100).toFixed(dp)}%` : "--");
 const rate = (c: number, s: number) => (s > 0 ? c / s : 0);
 
-const monthName = (m: string) => {
-  const [y, mo] = m.split("-").map(Number);
-  return new Date(Date.UTC(y, mo - 1)).toLocaleDateString("en-AU", {
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  });
-};
 const monthShort = (m: string) => {
   const [y, mo] = m.split("-").map(Number);
   return new Date(Date.UTC(y, mo - 1)).toLocaleDateString("en-AU", {
@@ -122,12 +117,14 @@ interface TrendSeries {
 }
 
 function Section({
+  id,
   label,
   title,
   note,
   children,
   className = "",
 }: {
+  id?: string;
   label: string;
   title?: string;
   note?: ReactNode;
@@ -135,7 +132,7 @@ function Section({
   className?: string;
 }) {
   return (
-    <section className={`section-rule ${className}`}>
+    <section id={id} className={`section-rule ${className}`}>
       <aside className="section-label">
         <span />
         <p>{label}</p>
@@ -374,6 +371,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
 
   return (
     <div className="space-y-14">
+      <InquiryBanner />
       <header className="hero-grid">
         <div className="hero-meta">
           <span />
@@ -402,6 +400,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
           <p className="hero-small">
             Monthly BITRE route data refreshed {monthlyRefresh}. The latest reporting month is {monthName(latest)}.
           </p>
+          <a className="mt-4 inline-block text-base font-semibold text-alert underline" href="#airfares">
+            Compare return airfares
+          </a>
         </div>
       </header>
 
@@ -422,6 +423,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
           detail={`${pct(byMonth.get(worstFrame)!.c, byMonth.get(worstFrame)!.s)} cancelled`}
         />
       </section>
+
+      <Section id="airfares" label="Airfares" title="What does a Sydney return trip cost?">
+        <FareComparison />
+      </Section>
 
       <Section
         label="trend"

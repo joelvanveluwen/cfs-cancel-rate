@@ -1,0 +1,195 @@
+.intro {
+  max-width: 65ch;
+  margin-top: 1rem;
+  line-height: 1.45;
+}
+
+.period {
+  display: inline-flex;
+  margin: 1.25rem 0;
+  border: 1px solid var(--color-ink);
+}
+
+.period label {
+  position: relative;
+  cursor: pointer;
+}
+
+.period input {
+  position: absolute;
+  opacity: 0;
+}
+
+.period span {
+  display: block;
+  padding: 0.7rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.period input:checked + span {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.period input:focus-visible + span {
+  outline: 2px solid var(--color-alert);
+  outline-offset: 3px;
+}
+
+.finding {
+  max-width: 66ch;
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.45;
+}
+
+.finding strong {
+  color: var(--color-alert);
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table caption {
+  padding-bottom: 0.55rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.table thead {
+  border-block: 1px solid var(--color-ink);
+}
+
+.table th,
+.table td {
+  padding: 0.85rem 0.75rem;
+  text-align: right;
+}
+
+.table thead th {
+  font: 500 0.875rem/1.3 var(--font-mono);
+}
+
+.table th:first-child {
+  width: 42%;
+  text-align: left;
+}
+
+.table th:nth-child(2) {
+  width: 20%;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.table tbody th {
+  font-size: 1.05rem;
+  line-height: 1.25;
+  font-weight: 650;
+}
+
+.table small {
+  display: block;
+  margin-top: 0.25rem;
+  font: 400 0.8125rem/1.35 var(--font-mono);
+  color: #5e5551;
+}
+
+.coffs {
+  background: var(--color-alert-soft);
+  color: var(--color-alert);
+}
+
+.coffs th:first-child {
+  box-shadow: inset 3px 0 var(--color-alert);
+}
+
+.rate {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.rate strong {
+  min-width: 5ch;
+}
+
+.track {
+  flex: 1;
+  height: 0.4rem;
+  background: var(--color-line);
+}
+
+.track span {
+  display: block;
+  height: 100%;
+  background: var(--color-soft);
+}
+
+.coffs .track span {
+  background: var(--color-alert);
+}
+
+.method {
+  margin-top: 1rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.method summary {
+  width: fit-content;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.method p {
+  max-width: 75ch;
+  margin-top: 0.65rem;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.sources a {
+  text-decoration: underline;
+}
+
+@media (max-width: 620px) {
+  .table th,
+  .table td {
+    padding: 0.75rem 0.4rem;
+  }
+
+  .table th:first-child {
+    width: 49%;
+  }
+
+  .table th:nth-child(2) {
+    width: 24%;
+  }
+
+  .table tbody th {
+    font-size: 1rem;
+  }
+
+  .rate {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 0.35rem;
+  }
+
+  .track {
+    width: 100%;
+    flex: none;
+  }
+}

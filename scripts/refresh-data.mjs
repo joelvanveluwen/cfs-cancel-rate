@@ -34,9 +34,15 @@ console.log("Refreshing Coffs Harbour flight cancellation data.");
 
 run("Official monthly BITRE data", "npm", ["run", "fetch-data"]);
 const recentOk = run("Recent flight-level disruption log", "npm", ["run", "fetch-recent"], { required: false });
+const faresOk = run("BITRE cheapest available return fares", "npm", ["run", "fetch-fares"], { required: false });
 
 console.log("\nRefresh complete.");
 console.log("- data/cfs.json has the latest BITRE monthly route snapshot available from data.gov.au.");
+console.log(
+  faresOk
+    ? "- data/fares.json has 12 monthly BITRE fares for each Sydney comparison route."
+    : "- data/fares.json was not refreshed. Check the BITRE domestic airfares release and rerun npm run fetch-fares."
+);
 console.log(
   recentOk
     ? "- data/recent.json was refreshed from the flight-level API."

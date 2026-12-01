@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Coffs Harbour Flight Cancellations",
   description:
-    "How often flights between Coffs Harbour and Sydney are cancelled, using official BITRE on-time performance data.",
+    "Track Coffs Harbour–Sydney flight cancellations and compare return fares and prices per kilometre with Ballina, Port Macquarie, Brisbane and Melbourne using BITRE data.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
